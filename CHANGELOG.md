@@ -1,5 +1,14 @@
 # Changelog
 
+<!-- semifold:release version=0.1.2 -->
+## v0.1.2
+
+### Chores
+
+- [`67bc8e8`](https://github.com/noctisynth/dsh-plugin-rioterm/commit/67bc8e8980a929a3ff2f966a26b1eb85bb42654c): 将 DSH 兼容范围调整为 >=0.2.0 <0.4.0，同时覆盖 DSH 0.2 与 0.3。 ([#3](https://github.com/noctisynth/dsh-plugin-rioterm/pull/3) by @fu050409)
+- [`67bc8e8`](https://github.com/noctisynth/dsh-plugin-rioterm/commit/67bc8e8980a929a3ff2f966a26b1eb85bb42654c): 在 README 中添加 Rio 终端示例截图，并将截图目录包含在发布包中，确保说明页图片可用。 ([#3](https://github.com/noctisynth/dsh-plugin-rioterm/pull/3) by @fu050409)
+<!-- semifold:release:end -->
+
 <!-- semifold:release version=0.1.1 -->
 ## v0.1.1
 
