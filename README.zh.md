@@ -4,6 +4,8 @@
 
 在 DeepSeek Harness（DSH）右侧栏使用交互式终端，从当前会话的工作目录启动 shell。Rio 终端与 DSH 内置终端并存，不接管 Agent 的终端。
 
+![在 DeepSeek Harness 中运行 fish 的 Rio 终端](<docs/images/rio-terminal-example.png>)
+
 - 支持键盘输入、粘贴、文本选择、滚轮和终端输出查找。
 - 切换标签或刷新页面后，可恢复仍在运行的原终端。
 - 支持字体、配色、留白、DOM / Canvas 渲染器等设置。

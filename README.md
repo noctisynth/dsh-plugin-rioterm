@@ -4,6 +4,8 @@ English | [中文](README.zh.md)
 
 Use an interactive terminal in the right sidebar of DeepSeek Harness (DSH), launching a shell in the current session's working directory. Rio terminal runs alongside DSH's built-in terminal and does not take over the Agent's terminal.
 
+![Rio terminal running fish in DeepSeek Harness](<docs/images/rio-terminal-example.png>)
+
 - Supports keyboard input, paste, text selection, scrolling, and searching terminal output.
 - Restores the still-running terminal after switching tabs or refreshing the page.
 - Configurable fonts, colors, padding, and DOM / Canvas renderers.
